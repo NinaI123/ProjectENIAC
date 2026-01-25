@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 16e798db2936fd440a0a5ee5b6bcb055
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ambienceSource: {instanceID: 0}
+  - tickSource: {instanceID: 0}
+  - humClip: {fileID: 8300000, guid: e0e8fc7e2e1fbde4986b18155642ce29, type: 3}
+  - machineTickClip: {fileID: 8300000, guid: 14bb6eb63a48d8e448c9bff95245580b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
